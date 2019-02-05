@@ -277,3 +277,6 @@ Any instructions needed to help others contribute to this repository
 
 Step by step instructions so that the developer can understand how code gets updated
 ```
+
+### Acknowledge
+- Andela Team
