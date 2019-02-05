@@ -10,7 +10,7 @@ A success response should have the name of the resource in single and the body o
 }
 ``` 
 Example:
-- Endpoint: `GET /api/v1/users/userId` (users is the resource that we are trying to access, but as we said in the response, we should use singular `user` instead of `users`
+- Endpoint: `GET /api/v1/users/userId` (users is the resource that we are trying to access, but as we said in the response, we should use singular `user` instead of `users`)
 - Expected response:
    ```
      {
