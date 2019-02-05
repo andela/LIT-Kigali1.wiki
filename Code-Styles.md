@@ -10,9 +10,6 @@ The following style guides would help us ensure uniformity in the way we write c
 ##### JavaScript:
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 
-##### PHP:
-- [PHP Standards Recommendation (PSR)](https://www.php-fig.org/psr/)
-
 ##### React:
 - [React esLint file](https://goo.gl/6ADSZb)
 
