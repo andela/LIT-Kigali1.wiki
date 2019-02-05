@@ -6,3 +6,19 @@
 - POST for adding data.
 - PUT for updating data 
 - DELETE for deleting data.
+
+### Searching, sorting, filtering and pagination
+All of these actions are simply the query on one dataset. There will be no new set of APIs to handle these actions. We need to append the query params with the GET method API.
+Let’s understand with few examples how to implement these actions.
+
+- Sorting
+E.g GET /api/v1/articles?sort=category_asc would sort articles by categories in ascending order.
+
+- Filtering
+E.g GET /api/v1/articles?category=it would filter the articles list data that belong to it category.
+
+- Searching
+E.g GET /api/v1/articles?search=andela
+
+- Pagination
+Eg. GET /api/v1/articles?page=23 means get the list of articles on 2rd page.
