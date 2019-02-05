@@ -95,3 +95,6 @@ Your now left with a working `master` but all your other branches are outdated. 
   - `git checkout ft-user-authorisation`
   - `git fetch`
   - `git rebase develop`
+
+### Acknowledge
+- Andela Team
