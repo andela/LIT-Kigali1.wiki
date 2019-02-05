@@ -6,7 +6,7 @@ The API url should include the version of the API such as for version 1, the url
 A success response should have the name of the resource in single and the body of the resouce
 ```
 {
-   resourceName: Body of the resource
+   "resourceName": Body of the resource
 }
 ``` 
 Example:
@@ -14,11 +14,11 @@ Example:
 - Expected response:
    ```
      {
-       user: {
-          id: uuid,
-          email: string,
-          firstName: string,
-          lastName: string
+       "user": {
+          "id": uuid,
+          "email": string,
+          "firstName": string,
+          "lastName": string
        }
      }
 ### Request Verbs
