@@ -41,4 +41,4 @@ Let’s understand with few examples how to implement these actions.
 - *Pagination*: `GET /api/v1/articles?page=23` means get the list of articles on 2rd page.
 
 ### Acknowlege
-- [Andela](https://andela.com)
+- [Andela Team](https://andela.com)
