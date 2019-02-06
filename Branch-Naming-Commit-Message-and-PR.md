@@ -197,10 +197,6 @@ Step by step instructions on how to run the tests so that the developer can be s
 
 Any instructions needed to help others contribute to this repository
 
-## Deployment
 
-Step by step instructions so that the developer can understand how code gets updated
-```
-
-### Acknowledge
+## Acknowledge
 - [Andela Team](https://andela.com)
