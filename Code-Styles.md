@@ -21,4 +21,4 @@ The following style guides would help us ensure uniformity in the way we write c
 >Each of the above style guides will most likely have a linter (and it's IDE plugin/extension), make sure you install it to make things easy for you; for instance [ESLint for VSCode](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). And also add it as part of your build process. See a [compiled list here](https://github.com/AndelaOSP/awesome-linters).
 
 ### Acknowledge
-- Andela Team
+- [Andela Team](https://andela.com)
