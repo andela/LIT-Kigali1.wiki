@@ -203,4 +203,4 @@ Step by step instructions so that the developer can understand how code gets upd
 ```
 
 ### Acknowledge
-- Andela Team
+- [Andela Team](https://andela.com)
